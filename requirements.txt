@@ -1,0 +1,44 @@
+# =============================================================================
+# Wasteer Bunker Intelligence System — Python Dependencies
+# =============================================================================
+# Tested with Python 3.10+
+# Install:  pip install -r requirements.txt
+# =============================================================================
+
+# --- Core scientific stack ---
+numpy>=1.24,<2.0
+scipy>=1.10
+pandas>=2.0
+
+# --- Optimization (Challenge 2 routing) ---
+cvxpy>=1.4
+osqp>=0.6.3                # default QP solver used by cvxpy
+
+# --- Visualization ---
+matplotlib>=3.7
+plotly>=5.14
+
+# --- Dashboard ---
+streamlit>=1.28
+
+# --- Notebook support ---
+jupyter>=1.0
+ipykernel>=6.25
+
+# --- Data parsing / utilities ---
+python-dateutil>=2.8
+
+# =============================================================================
+# Optional (only if you want to regenerate the documentation files)
+# =============================================================================
+# python-docx>=0.8.11      # for generating .docx reports from Python
+
+# =============================================================================
+# Notes
+# =============================================================================
+# - cvxpy will pull in osqp, clarabel, and other solvers automatically.
+# - If you only need Challenge 1 (no routing optimization), you can
+#   omit cvxpy and osqp — the package degrades gracefully without them
+#   (routing_optimizer.py falls back to a greedy heuristic).
+# - On Apple Silicon, you may need to install scipy via conda instead of pip:
+#       conda install -c conda-forge scipy

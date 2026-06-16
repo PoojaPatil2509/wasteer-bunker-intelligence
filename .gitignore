@@ -1,0 +1,39 @@
+# Data files (proprietary - never commit)
+data/
+**/lidar_raw/
+**/shipments_raw/
+**/photos_raw/
+*.vtk
+waste_code_properties.pdf
+Bunker-*.png
+
+# Outputs / cache
+outputs/
+**/cache/
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OS
+*~
+.~lock.*
